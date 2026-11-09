@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LinkUp</title>
+<style>
+html,body{height:100%;margin:0;background:#17140F;color:#F6F1E9;font-family:'Hiragino Sans','Noto Sans JP',sans-serif}
+.w{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+img{height:min(10vh,72px);max-width:60vw}
+p{font-size:clamp(15px,2vw,22px);color:#B9B0A2;letter-spacing:.06em}
+</style>
+<div class="w"><img src="logo_light.png" alt="LinkUp"><p>少しお待ちください</p></div>
+<script>
+// コーチ用：どれかキーを押すと、スライドに戻る
+addEventListener('keydown',function(){ if(history.length>1)history.back(); });
+</script>
+</head></html>
