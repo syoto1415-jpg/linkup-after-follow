@@ -1,6 +1,6 @@
 // 受講生向け案内スライド共通エンジン（1つのスライドに、他のプランの情報は一切出さない）
-// 返事の期限（最終コーチングから何週間以内か）。最終コーチングから2週間以内（全プラン共通）。変えるときはここの数字だけ変える。
-const DEADLINE_DAYS = '2';
+// 返事の期限（最終コーチングから何週間以内か）。最終コーチングから1週間以内（全プラン共通）。変えるときはここの数字だけ変える。
+const DEADLINE_DAYS = '1';
 (function(){
   const deck=document.getElementById('deck'), slides=[...document.querySelectorAll('.slide')];
   const notes=document.getElementById('notes'), prog=document.getElementById('progress');
