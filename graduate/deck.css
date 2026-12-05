@@ -163,3 +163,8 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0 14px;font-variant
 .active .cell{transform:none;opacity:1}
 @media print{.cell{opacity:1!important;transform:none!important}}
 .dots.many .lb{font-size:56px}.dots.many .lb small{font-size:40px}
+
+/* 通常料金（割引前）カード */
+.pc.plain{padding-bottom:44px}
+.pc.plain .yen{margin-top:54px}
+.pc.plain .meta{margin-top:26px}
